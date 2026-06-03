@@ -71,3 +71,19 @@ else:
     print(result)
 finally:
     print("execution completed")
+
+
+ #Withdran core logic with custom Exception Handling
+
+balance = 5000
+
+try:
+
+    amount = int(input("please Enter the Amount"))
+
+    if amount > balance:
+        raise ValueError("insufficient fund")
+    balance-=amount
+    print(f"Remaining balance is {balance}")
+except ValueError as error:
+    print(f"Transactionfailed{error}")
