@@ -55,3 +55,19 @@ print(person)
 print(status)
 print(range)
 print(range1)
+
+
+# Exception handlin inpyhton
+
+
+try:
+    num = int(input("enter a number"))
+    result = 10/num
+except ZeroDivisionError as error:
+    print(error)
+except ValueError as error:
+    print(f"The error is",error)
+else:
+    print(result)
+finally:
+    print("execution completed")
